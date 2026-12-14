@@ -8,6 +8,8 @@ from app.middleware.refresh_middleware import RefreshTokenMiddleware
 from fastapi.middleware.cors import CORSMiddleware
 
 
+import utils.transport
+import utils.session
 def create_app() -> FastAPI:
     app = FastAPI(title="Prevention AI API")
     logging.basicConfig(level=logging.INFO)
